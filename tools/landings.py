@@ -55,7 +55,7 @@ def build_landings():
         if fm:
             body = body.replace(fm.group(0), "")
             faqs = re.findall(r"^Q: (.+?)\nA: (.+?)$", fm.group(1), flags=re.M)
-        faq_html = "\n".join(f'      <details class="lp-q"><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>' for q, a in faqs)
+        faq_html = "\n".join(f'      <details class="lp-q"><summary><h3>{html.escape(q)}</h3></summary><p>{html.escape(a)}</p></details>' for q, a in faqs)
         body = body.replace("{{PROOF}}", proof).replace("{{CASES}}", cases).replace("{{REVIEW}}", review).replace("{{FAQ}}", faq_html)
         url = f"{SITE}/{slug}/"
         graph = [

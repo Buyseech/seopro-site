@@ -763,3 +763,5 @@ h1,h2,h3{overflow-wrap:break-word}
 .sp-hero h1.h1-shop .plat{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .sp-hero h1.h1-shop .plat i{font-style:normal;font-family:var(--cond);font-weight:700;font-size:clamp(18px,1.6vw,22px);letter-spacing:1px;line-height:1;color:var(--accent);border:2px solid var(--accent);border-radius:999px;padding:8px 14px}
 .sp-hero h1.h1-shop + .sp-hero-sub{margin-top:22px;font-size:min(6.1vw,44px)}
+/* FAQ questions are H3 for structure; they keep the summary's look */
+.lp-q summary h3{margin:0;font:inherit;color:inherit;letter-spacing:inherit;text-transform:none}
