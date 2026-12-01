@@ -33,6 +33,6 @@ Sends to Web3Forms (same account as buyseech.com and seopack.net), which emails 
 ## Before pointing seopro.si at it
 
 - Add `seopro.si` and `www.seopro.si` as custom domains on the Worker, and redirect `www` to `seopro.si` (the old site used `www.seopro.si`)
-- **Google Analytics:** create a GA4 property for seopro.si and paste its snippet where the comment says
+- **Google Analytics:** done. GA4 tag `G-CLGGG1DDX2` is in `tools/build.py` and every page in `public/`
 - Submit `https://seopro.si/sitemap.xml` in Search Console after the switch
 - Old blog images were not carried over (they were 2017 screenshots); the text was adjusted where it referred to them
