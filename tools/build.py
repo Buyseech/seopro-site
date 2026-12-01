@@ -90,7 +90,14 @@ def head(title, desc, url, og_type="website", extra="", robots="index, follow, m
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Google Analytics 4: add seopro.si's own GA4 snippet here (do not reuse the buyseech.com or seopack.net ID). -->
+<!-- Google tag (gtag.js) - GA4 property for seopro.si -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CLGGG1DDX2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', 'G-CLGGG1DDX2');
+</script>
 <title>{t}</title>
 <meta name="description" content="{d}">
 <link rel="canonical" href="{url}">
